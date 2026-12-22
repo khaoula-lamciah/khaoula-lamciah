@@ -1,8 +1,6 @@
-# Khaoula Lamciah
+Khaoula Lamciah
 
-Full-Stack Web Developer | Morocco
-
-Full-Stack Web Developer focused on building modern, scalable, and maintainable web applications. Interested in frontend development, backend architecture, database management, and application deployment.
+Full-Stack Web Developer focused on building modern, scalable, and maintainable web applications.
 
 ## Technical Skills
 
